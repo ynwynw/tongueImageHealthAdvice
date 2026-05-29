@@ -1,0 +1,28 @@
+<view class="container">
+  <view class="card" wx:if="{{record.id}}">
+    <view class="title">识别结果</view>
+    <view class="subtitle">系统已完成舌象识别与健康解读，以下内容仅作健康参考。</view>
+
+    <view wx:if="{{record.imageUrl}}" class="image-section">
+      <view class="section-title">舌象图片</view>
+      <image
+        class="result-image"
+        src="{{record.imageUrl}}"
+        mode="aspectFit"
+        bindtap="previewImage"
+        data-url="{{record.imageUrl}}"
+      />
+    </view>
+
+    <view class="result-row"><text>舌色：</text><text>{{record.tongue_color}}</text></view>
+    <view class="result-row"><text>舌苔：</text><text>{{record.coating_color}}</text></view>
+    <view class="result-row"><text>舌形：</text><text>{{record.tongue_shape}}</text></view>
+    <view class="result-row"><text>状态：</text><text>{{record.status_label}}</text></view>
+    <view class="section-title">体质解读</view>
+    <view class="paragraph">{{record.constitution_summary}}</view>
+    <view class="section-title">健康解读</view>
+    <view class="paragraph">{{record.health_interpretation}}</view>
+    <view class="section-title">个性化建议</view>
+    <view class="paragraph">{{record.suggestion_text}}</view>
+  </view>
+</view>

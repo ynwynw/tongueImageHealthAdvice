@@ -1,0 +1,32 @@
+{
+  "pages": [
+    "pages/login/index",
+    "pages/register/index",
+    "pages/home/index",
+    "pages/capture/index",
+    "pages/result/index",
+    "pages/history/index",
+    "pages/chat/index",
+    "pages/knowledge/index",
+    "pages/profile/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "舌象健康建议小程序",
+    "navigationBarBackgroundColor": "#fff7ef",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f4efe6"
+  },
+  "tabBar": {
+    "color": "#7c6857",
+    "selectedColor": "#bf5a2b",
+    "backgroundColor": "#fffaf4",
+    "list": [
+      { "pagePath": "pages/home/index", "text": "首页" },
+      { "pagePath": "pages/history/index", "text": "记录" },
+      { "pagePath": "pages/knowledge/index", "text": "知识" },
+      { "pagePath": "pages/profile/index", "text": "我的" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

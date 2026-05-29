@@ -1,0 +1,48 @@
+page {
+  background: linear-gradient(180deg, #f7f0e5 0%, #efe4d3 100%);
+  color: #2d2117;
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+.container {
+  padding: 28rpx;
+}
+
+.card {
+  background: rgba(255, 250, 244, 0.95);
+  border-radius: 28rpx;
+  padding: 28rpx;
+  box-shadow: 0 20rpx 60rpx rgba(82, 57, 32, 0.08);
+}
+
+.title {
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 12rpx;
+  color: #7c6857;
+  line-height: 1.7;
+}
+
+.primary-btn {
+  margin-top: 24rpx;
+  background: linear-gradient(120deg, #bf5a2b, #8b3f1c);
+  color: #ffffff;
+  border-radius: 999rpx;
+}
+
+.secondary-btn {
+  margin-top: 24rpx;
+  background: rgba(191, 90, 43, 0.12);
+  color: #8b3f1c;
+  border-radius: 999rpx;
+}
+
+.input {
+  margin-top: 20rpx;
+  padding: 20rpx 22rpx;
+  border-radius: 20rpx;
+  background: rgba(255, 255, 255, 0.88);
+}
